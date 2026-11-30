@@ -1,0 +1,3 @@
+mayhem/build-fuzz/
+mayhem/build-tests/
+/fuzz_*

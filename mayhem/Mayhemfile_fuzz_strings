@@ -1,0 +1,11 @@
+project: savantenvs/EQEmu
+target: fuzz_strings
+
+cmds:
+  - cmd: /mayhem/fuzz_strings
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_strings/testsuite
